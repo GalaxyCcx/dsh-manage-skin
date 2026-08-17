@@ -1,0 +1,28 @@
+{
+  "id": "maid-atelier",
+  "name": "皮肤管理",
+  "nameEn": "Skin Manager",
+  "author": "ccxanxus",
+  "tagline": "在原版女仆工坊皮肤上迭代：皮肤管理、自定义上传与内置骑士王包",
+  "description": "DeepSeek Harness Web GUI 皮肤插件。在 dsh-external/dsh-deep-whale 的深海女仆工坊皮肤上继续迭代：设置页提供皮肤管理（切换、风格、图层替换、添加自定义皮肤），并内置骑士王（Saber）皮肤包。",
+  "tags": [
+    "anime",
+    "maid",
+    "saber",
+    "navy",
+    "ornate",
+    "manager"
+  ],
+  "accent": "#c5a468",
+  "bodyAttr": "data-dsh-maid-atelier",
+  "package": "dsh-manage-skin",
+  "wiring": {
+    "id": "ui-skin-maid-atelier",
+    "bundleWired": false
+  },
+  "preview": {
+    "light": "preview/light.webp",
+    "dark": "preview/dark.webp"
+  },
+  "order": 5
+}

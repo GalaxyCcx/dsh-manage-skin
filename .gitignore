@@ -1,0 +1,9 @@
+node_modules/
+extracted-assets/
+saber-assets/
+saber-source/
+__pycache__/
+.vite/
+*.map
+.DS_Store
+Thumbs.db

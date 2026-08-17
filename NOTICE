@@ -1,0 +1,49 @@
+dsh-manage-skin
+===============
+
+This plugin is an iteration of the upstream DeepSeek Harness skin
+「深海女仆工坊 / Abyssal Maid Atelier」:
+
+  https://github.com/dsh-external/dsh-deep-whale
+
+The original plugin is published under CC BY-NC-SA 4.0. This repository
+keeps that license (ShareAlike) and retains the upstream attribution chain.
+
+Third-party derivative notice (CC BY-NC-SA 4.0 attribution chain)
+----------------------------------------------------------------
+
+The maid-atelier artwork is a tertiary derivative. Per the ShareAlike and
+Attribution requirements of CC BY-NC-SA 4.0, every upstream author in the
+chain is credited:
+
+1. 一创 (initial creation): 上善 —— 鲸鱼娘 (whale-girl) 角色形象的原作者。
+   个人主页 (profile): https://www.pixiv.net/users/62155430
+   The original whale-girl character design.
+
+2. 二创 (secondary creation): zipzip —— 在上善的鲸鱼娘形象基础上加入
+   DeepSeek 元素的女仆鲸鱼娘 (maid whale-girl) 二次设计（生成模型：GPT Image 2）。
+   个人主页 (profile): https://www.pixiv.net/users/18604994
+   The maid whale-girl redesign adding DeepSeek elements, based on 上善's
+   whale-girl (generated with GPT Image 2).
+
+3. 三创 (upstream skin): Small-tailqwq (dsh-external/dsh-deep-whale) ——
+   原皮肤使用的素材为该形象的 DeepSeek 元素再设计。
+   The DeepSeek-element secondary design used in the original skin.
+
+4. 本仓库 (this plugin): ccxanxus (ccxanxus/dsh-manage-skin) ——
+   在原皮肤插件上迭代：皮肤管理（目录、风格、图层替换、自定义上传）
+   与内置骑士王皮肤包。
+   Iteration of the original plugin: in-app skin management and a bundled
+   Saber pack.
+
+Saber / Fate fan work
+---------------------
+
+The bundled 「骑士王」 pack is unofficial fan artwork inspired by Artoria
+Pendragon (Saber) from the Fate series. Fate and related characters are
+trademarks and copyrights of Type-Moon and their respective owners. This
+pack is non-commercial fan work and is not affiliated with or endorsed by
+Type-Moon.
+
+Usage terms: CC BY-NC-SA 4.0 —— 署名必须保留以上完整创作链；
+非商业性使用；衍生作品必须以相同方式共享。

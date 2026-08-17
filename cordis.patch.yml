@@ -1,0 +1,6 @@
+# dsh-manage-skin bundle patch: occupies the original maid-atelier skin slot.
+# Install with `dsh plugin --profile <name> add <path-or-git-url>`.
+# Uninstall the upstream maid-atelier plugin first; both decorate the same Web GUI.
+- insert:
+    - id: ui-skin-maid-atelier
+      name: dsh-manage-skin
