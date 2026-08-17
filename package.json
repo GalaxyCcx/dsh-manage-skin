@@ -13,11 +13,11 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ccxanxus/dsh-manage-skin.git"
+    "url": "git+https://github.com/GalaxyCcx/dsh-manage-skin.git"
   },
-  "homepage": "https://github.com/ccxanxus/dsh-manage-skin",
+  "homepage": "https://github.com/GalaxyCcx/dsh-manage-skin",
   "bugs": {
-    "url": "https://github.com/ccxanxus/dsh-manage-skin/issues"
+    "url": "https://github.com/GalaxyCcx/dsh-manage-skin/issues"
   },
   "dsh": {
     "bundle": {

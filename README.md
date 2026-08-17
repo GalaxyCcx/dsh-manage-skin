@@ -26,13 +26,13 @@ DeepSeek Harness Web GUI 皮肤插件：**皮肤管理** + 原版深海女仆工
 # 若已安装原版女仆工坊皮肤，先卸掉
 dsh plugin --profile web remove @dsh-external/dsh-client-ui-skin-maid-atelier
 
-dsh plugin --profile web add github:ccxanxus/dsh-manage-skin
+dsh plugin --profile web add github:GalaxyCcx/dsh-manage-skin
 ```
 
 本地目录安装：
 
 ```sh
-git clone https://github.com/ccxanxus/dsh-manage-skin.git
+git clone https://github.com/GalaxyCcx/dsh-manage-skin.git
 dsh plugin --profile web add ./dsh-manage-skin
 ```
 
